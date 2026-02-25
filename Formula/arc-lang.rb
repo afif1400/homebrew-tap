@@ -1,4 +1,4 @@
-class Arc < Formula
+class ArcLang < Formula
   desc "Minimal, LLM-native architecture diagram language and renderer"
   homepage "https://github.com/afif1400/arc"
   version "0.1.0"
